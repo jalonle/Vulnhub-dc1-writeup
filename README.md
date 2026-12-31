@@ -21,7 +21,7 @@ flowchart LR
 
 ## 报告
 
-完整过程（含全部命令、参数、实际输出、flag 原文与修复建议）见 [reports/VulnHub-DC1-Pentest-Report.docx](reports/VulnHub-DC1-Pentest-Report.docx)。
+完整过程（含全部命令、参数、实际输出、flag 原文与修复建议）见 [reports/VulnHub-DC1-Pentest-Report.md](reports/VulnHub-DC1-Pentest-Report.md)。
 
 ## 合规
 
