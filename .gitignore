@@ -1,0 +1,6 @@
+*.zip
+*.ova
+*.vmdk
+*.log
+.DS_Store
+output/
